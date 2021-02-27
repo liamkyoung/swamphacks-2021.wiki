@@ -1,3 +1,5 @@
+Many of these must be done before deciding the future of the game: the rules, objectives, and features.
+
 ## Code Quality
 - [ ] restructure index.js and rename variables
 
